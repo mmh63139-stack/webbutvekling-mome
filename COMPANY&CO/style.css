@@ -1,0 +1,138 @@
+@charset "UTF-8";
+
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    color: #333;
+
+}
+
+header {
+    background-color: #333;
+    position: fixed;        
+    top: 0;                 
+    width: 100%;            
+    z-index: 1000;}
+
+.hero{
+    height: 100vh;
+    background-image: url(imge/pexels-kevin-ku-577585.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.material-icons {
+    color: aqua;
+}
+
+.navbar p{
+    color: aliceblue;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    justify-content: space-between;
+
+}
+
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar .links {
+    display: flex;
+    gap: 15px; 
+}
+
+
+.overlay {
+    text-align: center;
+    padding: 150px 20px;
+}
+
+.textbox {
+    background-color: rgba(0, 0, 0, 0.6);
+    display: inline-block;
+    padding: 25px 40px;
+    border-radius: 10px;
+}
+
+.w {
+    color: rgb(245, 248, 248);
+    font-weight: bold;
+}
+
+.b {
+    color: aqua;
+    font-weight: bold;
+}
+
+.bl{
+    color: black;
+    font-weight: bold;
+}
+
+.textbox p {
+    color: #EEE;
+    font-size: 24px;
+    
+}
+
+h1{
+    font-size: 70px;
+}
+
+h2{
+    font-size: 60px;
+}
+
+
+
+.secend{
+    height: 100vh;
+
+}
+.h12{
+    text-align: center;
+    padding: 300px;
+}
+
+.information input{
+    height: normal ;
+    width: 400px;
+}
+
+textarea{
+    height:100px ;
+    width:400px;
+}
+
+.right{
+    display: inline-block;
+    padding: 40px 0px;
+    text-align: left;
+}
+
+.button2{
+    font-size: 40px;   
+    margin-left: 270px;
+    background-color: aqua;
+    pointer-events: auto;
+}
+
+footer{
+    text-align: center;
+    background-color: #333;
+    color: white;
+    font-family: inherit;
+}
+
+footer .material-icons{
+    color: #EEE;
+}

@@ -1,0 +1,70 @@
+@charset "UTF-8";
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); 
+    grid-template-rows: repeat(5, 1fr); 
+    gap: 0px;
+    height: 100vh;
+    padding: 10px;
+    box-sizing: border-box;
+  }
+
+  .grid-container section {
+    background-size: cover;
+    background-position: center;
+ }
+  
+waw
+  
+
+  #a {
+    grid-column: 2/  3 ;
+    grid-row: 1/2 ;
+    background-image: url(imges/a.jpg);
+  }
+  #b {
+    grid-column: 3/4 ;
+    grid-row: 1/2;
+    background-image: url(imges/b.webp);
+  }
+  #c {
+    grid-column: 4/5 ;
+    grid-row:1/2 ;
+    background-image: url(imges/c.jpg);
+  }
+  #d {
+    grid-column:2/  3 ;
+    grid-row: 2/3;
+    background-image: url(imges/d.jpg);
+  }
+  #e{
+    grid-column: 4/5 ;
+    grid-row: 2/3 ;
+    background-image: url(imges/e.jpg);
+  }
+  #f {
+    grid-column: 2/3 ;
+    grid-row:3/4 ;
+    background-image: url(imges/f.jpg);
+  }
+  #g {
+    grid-column:3/4 ;
+    grid-row:3/4  ;
+    background-image: url(imges/g.webp);
+  }
+  #h {
+    grid-column: 4/5 ;
+    grid-row: 3/4 ;
+    background-image: url(imges/h.jpg);
+  }
+  #i {
+    grid-column: 2/3 ;
+    grid-row: 4/5;
+    background-image: url(imges/i.jpg);
+  }
+  #j {
+    grid-column: 2/3 ;
+    grid-row: 5/6 ;
+    background-image: url(imges/j.jpg);
+  }

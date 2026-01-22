@@ -1,0 +1,65 @@
+@charset "UTF-8";
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    grid-template-rows: repeat(3, 1fr); 
+    gap: 0px;
+    height: 100vh;
+    padding: 10px;
+    box-sizing: border-box;
+  }
+  
+
+  .grid-container section {
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    height: 50vh;
+  }
+  
+  .grid-container section h2 {
+    position: absolute;
+    margin: 0;
+    padding: 10px 15px;
+    border-radius: 5px;
+    color: white;
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+
+
+  
+
+  #box1 {
+    grid-column: 1 / span 2; 
+    grid-row: 1 / 2;
+    background-image: url(/img/heat.jpg);
+  }
+  
+  #box2 {
+    grid-column: 3 / span 2; 
+    grid-row: 1 / 2;
+    background-image: url(/img/usualsuspects.jpg);
+  }
+
+  #box3 {
+    grid-column: 2 / span 2; 
+    grid-row: 2 / 3;
+    background-image: url(/img/rififi.jpg);
+    
+  }
+  
+  
+  #box4 {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    background-image: url(/img/insideman.jpg);
+  }
+  
+  #box5 {
+    grid-column: 4 / 5;
+    grid-row: 2 / 3;
+    background-image: url(/img/bankjob.jpg);
+  }

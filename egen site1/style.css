@@ -1,0 +1,64 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.bakgrund.sida1 h2,
+.bakgrund.sida1 p {
+    color: rgb(138, 108, 52);
+}
+main {
+    padding: 20px;
+    text-align: center;
+}
+
+img.rounded {
+    border-radius: 15px;
+}
+
+img {
+    display: block;
+    margin: 20px auto;
+}
+
+.border {
+    border: 3px solid #555;
+}
+
+.bakgrund {
+    background-image: url(img/6ab179d4-9b57-407a-8905-e670a36b3370\ \(1\).png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid #555;
+    padding: 8px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
